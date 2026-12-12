@@ -33,4 +33,9 @@ No installation needed. **Extract the NeuroSense_Studio ZIP** first. Open **Neur
 **Datasets**
 
 1. **Main_dataset-NeuroSense.csv**
+
+The main experiment includes 30 synthetic users, each with 500 sequential events. Ten profiles belong to each of the Weak, Moderate and Strong simulation conditions. Each event records activity, time, location, topic, preceding selections and one sampled confirmed item.
+
 2. **Pilot_Dataset- NeuroSense AI.csv**
+
+3. A separate pilot of 500 events exercises generator and validation behaviour. The experimental label set contains 15 AAC items.
