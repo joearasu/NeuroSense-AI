@@ -29,3 +29,7 @@ No installation needed. **Extract the NeuroSense_Studio ZIP** first. Open **Neur
 6. Open Review to record caregiver disagreement.
 7. Open Research to explore predictions, model comparisons and reliability.
 
+**Datasets**
+
+1. **Main_dataset-NeuroSense.xlsx**
+2. **Pilot_Dataset- NeuroSense AI.xlsx**
