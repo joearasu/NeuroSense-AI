@@ -38,4 +38,4 @@ The main experiment includes 30 synthetic users, each with 500 sequential events
 
 2. **Pilot_Dataset- NeuroSense AI.csv**
 
-3. A separate pilot of 500 events exercises generator and validation behaviour. The experimental label set contains 15 AAC items.
+A separate pilot of 500 events exercises generator and validation behaviour. The experimental label set contains 15 AAC items.
