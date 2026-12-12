@@ -5,6 +5,7 @@ NeuroSense AI investigates optional augmentative and alternative communication (
 
 **NeuroSense_Uncertainty.ipynb**
 
+After running the main functions of the program, upload the dataset to obtain the results. 
 Which process and compare the models, which generate 88 figures for visualization which are included in PNG and SVG formats, covering:
 - Weak/Moderate/Strong model comparisons.
 - All feature ablations and the four requested CHP comparisons.
