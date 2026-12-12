@@ -32,5 +32,5 @@ No installation needed. **Extract the NeuroSense_Studio ZIP** first. Open **Neur
 
 **Datasets**
 
-1. **Main_dataset-NeuroSense.xlsx**
-2. **Pilot_Dataset- NeuroSense AI.xlsx**
+1. **Main_dataset-NeuroSense.csv**
+2. **Pilot_Dataset- NeuroSense AI.csv**
