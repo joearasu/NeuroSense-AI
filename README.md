@@ -1,2 +1,3 @@
 # NeuroSense-AI
 NeuroSense AI investigates optional augmentative and alternative communication (AAC) vocabulary suggestions while leaving message confirmation with the user. The ranking experiments used 15,000 synthetic interactions from 30 generated profiles.
+No installation needed. **Extract the ZIP** first. Open **NeuroSense.html** in desktop Chrome. The file includes the application, illustrations, typeface, model and aggregate evidence. It works with the internet disconnected. The lock icon on narrow screens opens **Grown-ups**. Enter **12** for the 7 + 5 check. Returning to the board locks the adult area again.
